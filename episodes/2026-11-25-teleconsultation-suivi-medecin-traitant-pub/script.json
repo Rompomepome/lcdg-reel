@@ -1,0 +1,94 @@
+{
+  "slug": "teleconsultation-suivi-medecin-traitant-pub",
+  "date": "2026-11-25",
+  "rubrique": "numerique",
+  "label": "Téléconsultation",
+  "sous_titre": "Recevez-vous *le compte rendu* de téléconsultation ?",
+  "appel": "Nos 2 recommandations :",
+  "voix_off": "femme_agee",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "woman video call laptop home bright back view"
+    },
+    {
+      "duree": 9.0,
+      "fichier": "B1.mp4",
+      "requete": "hands smartphone credit card payment close up",
+      "texte": "Médecins traitants : votre patient téléconsulte *ailleurs*… | le compte rendu doit *vous être transmis*. | Mais le recevez-vous *à chaque fois* ?",
+      "voix": "[curious] Médecins traitants : votre patient téléconsulte un autre médecin… | le compte rendu doit vous être transmis. | Mais le recevez-vous à chaque fois ?",
+      "insert": {
+        "type": "appel",
+        "etapes": [
+          {
+            "icone": "telephone",
+            "label": "Téléconsultation",
+            "note": "un autre médecin",
+            "temps": 0
+          },
+          {
+            "icone": "courrier",
+            "label": "Compte rendu",
+            "note": "pour vous ?",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B2.mp4",
+      "requete": "has-sante.fr referentiel teleconsultation",
+      "texte": "Dans le référentiel de la HAS pour les plateformes agréées… | un seul critère vous vise : | proposer au patient de donner *vos coordonnées*. | Rien sur *la réception* du compte rendu.",
+      "voix": "Dans le référentiel de la H.A.S. pour les plateformes agréées par l’État… | un seul critère vous vise : | proposer au patient de donner les coordonnées de son médecin traitant. | Rien ne porte sur la réception du compte rendu.",
+      "insert": {
+        "type": "loupe",
+        "site": "Référentiel de la HAS",
+        "recherche": "réception du compte rendu",
+        "vide": "Aucun critère"
+      }
+    },
+    {
+      "duree": 15.0,
+      "fichier": "B3.mp4",
+      "requete": "wall calendar office bright",
+      "texte": "En téléconsultation, un arrêt de travail ne peut pas dépasser *3 jours*… | sauf s’il est prescrit ou renouvelé *par le médecin traitant*… | ou si le patient *justifie* ne pas pouvoir consulter en présentiel. | Au-delà, la prolongation revient *au médecin traitant*… | ou à un médecin qui voit le patient *au cabinet*.",
+      "voix": "En téléconsultation, un arrêt de travail ne peut pas dépasser trois jours, renouvellement compris… | sauf s’il est prescrit ou renouvelé par le médecin traitant, ou la sage-femme référente… | ou si le patient justifie qu’il ne peut pas consulter en présentiel pour le prolonger. | Au-delà, la prolongation revient au médecin traitant… | ou à un médecin qui voit le patient au cabinet.",
+      "insert": {
+        "type": "ordonnance",
+        "titre": "Arrêt de travail",
+        "marque": "Téléconsultation",
+        "lignes": [
+          {
+            "label": "3 jours au plus",
+            "note": "renouvellement compris",
+            "temps": 0
+          },
+          {
+            "label": "Sauf médecin traitant",
+            "note": "ou sage-femme référente",
+            "temps": 1
+          }
+        ],
+        "pied": "Au-delà : traitant ou cabinet",
+        "temps_pied": 3
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B4.mp4",
+      "requete": "page : https://www.has-sante.fr/jcms/p_3470126/fr/teleconsultation-referentiel-de-bonnes-pratiques-professionnelles-applicable-aux-societes-de-teleconsultation",
+      "texte": "Comment utiliser la téléconsultation *sans perdre le suivi* ? | Nos *2 recommandations* sont sur le site.",
+      "voix": "[curious] Comment utiliser la téléconsultation sans perdre le suivi de vos patients ? | Nos deux recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 2
+      }
+    }
+  ]
+}

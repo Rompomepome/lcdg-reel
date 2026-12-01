@@ -1,0 +1,166 @@
+{
+  "slug": "installation-enquete-mobilis",
+  "date": "2026-11-25",
+  "rubrique": "politique",
+  "label": "Régulation de l’installation",
+  "sous_titre": "Le Sénat a voté *avant l’enquête* qui vous interroge",
+  "appel": "Notre recommandation :",
+  "voix_off": "femme_jeune",
+  "badge": "Généralistes de ville",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "french village square street daylight"
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B1.mp4",
+      "requete": "laptop email inbox hands desk",
+      "texte": "Généralistes de ville et remplaçants : | l’Ordre et l’Irdes interrogent *un échantillon*… | sur vos choix d’installation, avec *l’enquête Mobilis*. | Le Sénat a pourtant *déjà voté*… | d’encadrer l’installation en zone très dotée.",
+      "voix": "[curious] Généralistes de ville et remplaçants : | l’Ordre et l’Irdès, un institut de recherche en économie de la santé, interrogent un échantillon d’entre vous… | sur vos choix d’installation, avec l’enquête Mobilis. | Le Sénat a pourtant déjà voté… | d’encadrer l’installation en zone très dotée.",
+      "insert": {
+        "type": "messagerie",
+        "titre": "Votre messagerie",
+        "messages": [
+          {
+            "de": "Ordre des médecins",
+            "objet": "Enquête Mobilis, avec l’Irdes",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 6.0,
+      "type": "chiffre",
+      "valeur": 20443,
+      "suffixe": "",
+      "legende": "généralistes reçoivent l’enquête par courriel, *jusqu’au 17 décembre*",
+      "fichier": "B2.mp4",
+      "requete": "smartphone notification on desk calm",
+      "voix": "Vingt mille quatre cent quarante-trois généralistes la reçoivent par courriel, jusqu’au dix-sept décembre, selon l’Ordre."
+    },
+    {
+      "duree": 8.0,
+      "fichier": "B3.mp4",
+      "requete": "road sign village entrance countryside",
+      "texte": "On vous demande votre *origine* géographique et sociale… | votre formation, vos lieux et vos pratiques *au fil des ans*.",
+      "voix": "On vous demande votre origine, géographique et sociale… | votre formation, vos lieux et vos pratiques, au fil de votre carrière.",
+      "insert": {
+        "type": "icones",
+        "cartes": [
+          {
+            "icone": "repere",
+            "label": "Origine",
+            "temps": 0
+          },
+          {
+            "icone": "compte_rendu",
+            "label": "Formation",
+            "temps": 1
+          },
+          {
+            "icone": "horloge",
+            "label": "Carrière",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 4.0,
+      "type": "phrase",
+      "fichier": "B4.mp4",
+      "requete": "paris senate building",
+      "texte": "Ce que le Sénat a voté, *le 11 juin* :",
+      "voix": "[matter-of-fact] Ce que le Sénat a voté, le onze juin :"
+    },
+    {
+      "duree": 16.0,
+      "fichier": "B5.mp4",
+      "requete": "map with pins hands planning",
+      "texte": "L’article 1er, contre *les déserts médicaux*. | Pour un généraliste libéral, ou salarié d’un centre de santé… | *s’installer* où l’offre est particulièrement élevée… | demanderait une *autorisation de l’ARS*, après avis de l’Ordre. | Contre un engagement *à temps partiel* en zone sous-dotée.",
+      "voix": "L’article premier de la proposition de loi contre les déserts médicaux. | Pour un généraliste libéral, ou salarié d’un centre de santé… | s’installer là où l’offre de soins est particulièrement élevée… | demanderait une autorisation préalable du directeur général de l’A.R.S., après avis du conseil départemental de l’Ordre. | Elle serait accordée contre un engagement à exercer à temps partiel en zone sous-dotée.",
+      "insert": {
+        "type": "frise",
+        "etapes": [
+          {
+            "label": "Projet d’installation en zone très dotée",
+            "temps": 2
+          },
+          {
+            "label": "Avis de l’Ordre",
+            "temps": 3
+          },
+          {
+            "label": "Autorisation de l’ARS",
+            "temps": 3
+          },
+          {
+            "label": "Temps partiel en zone sous-dotée",
+            "alerte": true,
+            "temps": 4
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B6.mp4",
+      "requete": "hourglass sand timer desk bright",
+      "texte": "Le texte n’est *pas définitif*. | L’examen s’est arrêté *faute de temps*. | Les résultats de Mobilis arriveront-ils *avant la loi* ? | Ni l’Ordre ni l’Irdes ne donnent *de date de publication*.",
+      "voix": "Le texte n’est pas définitif. | L’examen s’est arrêté faute de temps, et peut reprendre à tout moment. | [curious] Les résultats de Mobilis arriveront-ils avant la loi ? | Ni l’Ordre ni l’Irdès ne donnent de date de publication.",
+      "insert": {
+        "type": "sablier",
+        "pilules": [
+          {
+            "texte": "Le texte : examen interrompu",
+            "temps": 1
+          },
+          {
+            "texte": "Les résultats : quand ?",
+            "ton": "rouge",
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B7.mp4",
+      "requete": "doctor nameplate building entrance",
+      "texte": "Selon nous, Mobilis est l’outil *qui manquait*… | et il arrive *après le vote*.",
+      "voix": "[warm] Selon nous, Mobilis est l’outil qui manquait… | et il arrive après le vote.",
+      "insert": {
+        "type": "duel",
+        "cartes": [
+          {
+            "date": "11 juin",
+            "texte": "Le Sénat vote l’article 1er",
+            "temps": 0
+          },
+          {
+            "date": "Novembre",
+            "texte": "L’enquête vous interroge",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 8.0,
+      "fichier": "B8.mp4",
+      "requete": "open notebook pen bright desk top view",
+      "texte": "Vous avez reçu *le courriel de l’Ordre* ? | Notre recommandation et *nos demandes* sont sur le site.",
+      "voix": "[curious] Vous avez reçu le courriel de l’Ordre ? | Notre recommandation, et ce que nous demandons pour les résultats, sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 1
+      }
+    }
+  ]
+}

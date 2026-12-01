@@ -1,0 +1,74 @@
+{
+  "slug": "cholesterol-cibles-ldl-pub",
+  "date": "2026-11-25",
+  "rubrique": "clinique",
+  "label": "Cholestérol",
+  "sous_titre": "Pour la HAS, vos patients n’ont *plus de cible*",
+  "appel": "Nos 2 recommandations :",
+  "voix_off": "homme_age",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "stethoscope blood test report desk bright"
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B1.mp4",
+      "requete": "page : https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire",
+      "texte": "Médecins traitants : la HAS ne fixe *plus de cible* de LDL. | Sa recommandation est en ligne *depuis le 19 novembre*. | Ni en primaire, ni en secondaire *après la 1re année*.",
+      "voix": "[matter-of-fact] Médecins traitants : la H.A.S. ne fixe plus de cible de L.D.L. | Sa recommandation sur le risque cardiovasculaire est en ligne depuis le dix-neuf novembre. | Ni en prévention primaire, ni en prévention secondaire, au-delà de la première année après un syndrome coronarien aigu ou une revascularisation.",
+      "insert": {
+        "type": "ordonnance",
+        "titre": "Ordonnance",
+        "marque": "HAS",
+        "lignes": [
+          {
+            "label": "Statine",
+            "note": "décision partagée",
+            "temps": 0
+          }
+        ],
+        "pied": "Sans cible de LDL",
+        "temps_pied": 0
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B2.mp4",
+      "requete": "doctor desk telephone call hands notes",
+      "texte": "Et face *au cardiologue* ? | Le même patient peut recevoir *deux conduites*. | Aucune cible d’un côté… | de l’autre, un LDL *sous 1,4 mmol/L*… | réduit de moitié, si le risque est *très élevé*.",
+      "voix": "[curious] Et face au cardiologue ? | Le même patient peut recevoir deux conduites. | Aucune cible d’un côté… | et de l’autre, selon les recommandations européennes, un L.D.L. sous un virgule quatre millimole par litre… | et réduit au moins de moitié, si le patient est à risque très élevé.",
+      "insert": {
+        "type": "duel",
+        "cartes": [
+          {
+            "date": "Généraliste",
+            "texte": "Aucune cible de LDL",
+            "temps": 2
+          },
+          {
+            "date": "Cardiologue",
+            "texte": "LDL < 1,4 mmol/L, −50 %",
+            "temps": 3
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B3.mp4",
+      "requete": "notebook pen desk window light morning",
+      "texte": "Alors, *que faire* au cabinet ? | Nos *2 recommandations* sont sur le site.",
+      "voix": "[curious] Alors, que faire au cabinet ? | Nos deux recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 2
+      }
+    }
+  ]
+}

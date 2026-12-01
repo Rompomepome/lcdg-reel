@@ -1,0 +1,173 @@
+{
+  "slug": "cholesterol-cibles-ldl",
+  "date": "2026-11-25",
+  "rubrique": "clinique",
+  "label": "Cholestérol",
+  "sous_titre": "Pour la HAS, vos patients n’ont *plus de cible*",
+  "appel": "Nos 2 recommandations :",
+  "voix_off": "homme_age",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "stethoscope blood test report desk bright"
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B1.mp4",
+      "requete": "page : https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire",
+      "texte": "Médecins traitants : la HAS ne fixe *plus de cible* de LDL. | Sa recommandation est en ligne *depuis le 19 novembre*. | Ni en primaire, ni en secondaire *après la 1re année*.",
+      "voix": "[matter-of-fact] Médecins traitants : la H.A.S. ne fixe plus de cible de L.D.L. | Sa recommandation sur le risque cardiovasculaire est en ligne depuis le dix-neuf novembre. | Ni en prévention primaire, ni en prévention secondaire, au-delà de la première année après un syndrome coronarien aigu ou une revascularisation.",
+      "insert": {
+        "type": "ordonnance",
+        "titre": "Ordonnance",
+        "marque": "HAS",
+        "lignes": [
+          {
+            "label": "Statine",
+            "note": "décision partagée",
+            "temps": 0
+          }
+        ],
+        "pied": "Sans cible de LDL",
+        "temps_pied": 0
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B2.mp4",
+      "requete": "scientific charts printed paper hands desk",
+      "texte": "Pourquoi ? *Aucune étude* ne démontre… | qu’un traitement à cible fait mieux *qu’une dose fixe*. | Écrite pour le premier recours, elle privilégie *le bénéfice clinique*.",
+      "voix": "[thoughtful] Pourquoi ? Faute de données : aucune étude ne démontre… | qu’un traitement à cible de L.D.L. fait mieux qu’un traitement à dose fixe. | Écrite pour le premier recours, la recommandation privilégie le bénéfice clinique direct.",
+      "insert": {
+        "type": "choix",
+        "lignes": [
+          {
+            "label": "Traitement à cible : pas de preuve",
+            "ok": false,
+            "temps": 1
+          },
+          {
+            "label": "Bénéfice clinique démontré",
+            "ok": true,
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B4.mp4",
+      "requete": "pharmacist hands pill box counter daylight",
+      "texte": "En prévention primaire, la statine se propose en *décision partagée*… | dès *un facteur de risque* en plus de l’âge. | Mais à partir de *quel risque* ? | La HAS ne fixe *aucun seuil*.",
+      "voix": "En prévention primaire, la H.A.S. recommande, faiblement, de proposer une statine en décision partagée… | au patient qui a au moins un facteur de risque cardiovasculaire en plus de l’âge. | [curious] Mais à partir de quel niveau de risque ? | La H.A.S. ne fixe aucun seuil.",
+      "insert": {
+        "type": "choix",
+        "lignes": [
+          {
+            "label": "Au moins 1 facteur de risque en plus de l’âge",
+            "ok": true,
+            "temps": 1
+          },
+          {
+            "label": "Un seuil de risque",
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 6.0,
+      "type": "chiffre",
+      "valeur": 81,
+      "suffixe": " patients",
+      "legende": "traités par statine dans les essais, en prévention primaire, pour *1 événement* coronaire évité",
+      "fichier": "B5.mp4",
+      "requete": "pill bottle on kitchen table morning light",
+      "voix": "Le bénéfice ? Selon la H.A.S., dans les essais, il faut traiter quatre-vingt-un patients par statine, en prévention primaire, pour éviter un événement coronaire."
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B6.mp4",
+      "requete": "aspirin tablets blister close up daylight",
+      "texte": "L’aspirine en prévention primaire : *la HAS dit non*. | L’aspirine réduit de 13 % les événements cardiovasculaires… | mais augmente de *38 % les hémorragies* sévères.",
+      "voix": "[serious] L’aspirine en prévention primaire ? La H.A.S. recommande fortement de ne pas la prescrire. | En valeur relative, l’aspirine réduit de treize pour cent les événements cardiovasculaires… | mais elle augmente de trente-huit pour cent les hémorragies sévères.",
+      "insert": {
+        "type": "ticket",
+        "titre": "Aspirine, prévention primaire (en relatif)",
+        "lignes": [
+          {
+            "label": "Événements cardiovasculaires",
+            "valeur": "−13 %",
+            "ok": true,
+            "temps": 1
+          },
+          {
+            "label": "Hémorragies sévères",
+            "valeur": "+38 %",
+            "ok": false,
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 10.0,
+      "fichier": "B7.mp4",
+      "requete": "senior man kitchen glass of water pill daylight",
+      "texte": "Et vos patients *sans antécédent*, déjà sous aspirine ? | La recommandation ne dit ni quand, ni *comment l’arrêter*.",
+      "voix": "[curious] Et vos patients qui prennent déjà de l’aspirine en prévention primaire ? | La recommandation dit de ne pas la prescrire… mais ni comment, ni quand, arrêter un traitement en cours.",
+      "insert": {
+        "type": "sablier",
+        "pilules": [
+          {
+            "texte": "Ne pas prescrire",
+            "temps": 0
+          },
+          {
+            "texte": "Arrêter : quand, comment ?",
+            "ton": "rouge",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B8.mp4",
+      "requete": "doctor desk telephone call hands notes",
+      "texte": "Et face *au cardiologue* ? | Le même patient peut recevoir *deux conduites*. | Aucune cible d’un côté… | de l’autre, un LDL *sous 1,4 mmol/L*… | réduit de moitié, si le risque est *très élevé*.",
+      "voix": "[curious] Et face au cardiologue ? | Le même patient peut recevoir deux conduites. | Aucune cible d’un côté… | et de l’autre, selon les recommandations européennes, un L.D.L. sous un virgule quatre millimole par litre… | et réduit au moins de moitié, si le patient est à risque très élevé.",
+      "insert": {
+        "type": "duel",
+        "cartes": [
+          {
+            "date": "Généraliste",
+            "texte": "Aucune cible de LDL",
+            "temps": 2
+          },
+          {
+            "date": "Cardiologue",
+            "texte": "LDL < 1,4 mmol/L, −50 %",
+            "temps": 3
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B9.mp4",
+      "requete": "notebook pen desk window light morning",
+      "texte": "Alors, *que faire* au cabinet ? | Nos *2 recommandations* sont sur le site.",
+      "voix": "[curious] Alors, que faire au cabinet ? | Nos deux recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 2
+      }
+    }
+  ]
+}
