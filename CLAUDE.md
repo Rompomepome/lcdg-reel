@@ -15,6 +15,18 @@ Romain le 01/10/2026). Les valeurs vivent dans `config/charte.py` et nulle part 
 - Ne juge jamais un rendu sur un aperçu généré à part. `lcdg/controles.py` mesure le
   fichier de sortie ; c'est la seule vérification qui compte.
 
+## Formats livrés (Romain, 01/12/2026)
+
+**Plus de format LinkedIn (carré 1:1).** « Ne fais plus de format LinkedIn, tu fais uniquement en format reel et
+4:5, idem pour les reels LCDG » (01/12/2026, pour les reels LCDG comme pour Medadom). On livre :
+- le reel en **9:16** (`render.py`, pas `render_carre.py` ni `livrer.py`, qui rend aussi le carré) ;
+- le même reel en **4:5**, tiré du 9:16 par recadrage centré sur la zone sûre :
+  `ffmpeg -i reel_9x16.mp4 -vf "crop=1080:1350:0:285" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a copy reel_4x5.mp4` ;
+- les couvertures 9:16 et 4:5, la version pub dans ces deux formats, et les légendes (Instagram, Facebook,
+  publicité Meta ; plus de légende LinkedIn).
+Les mentions du carré plus bas (insert `"carre": false`, contrôles de `verifier.py` en carré, `render_carre`) ne
+servent plus que pour un ancien reel.
+
 ## Ton rôle
 
 Tu fais l'éditorial : le sujet, l'écriture, le choix des plans. Le montage est
