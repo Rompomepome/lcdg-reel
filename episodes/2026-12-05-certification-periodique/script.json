@@ -1,0 +1,198 @@
+{
+  "slug": "certification-periodique",
+  "date": "2026-12-05",
+  "rubrique": "pro",
+  "label": "Certification périodique",
+  "sous_titre": "Inscrit avant 2023 ? *8 actions* d’ici fin 2031",
+  "appel": "Nos 3 recommandations :",
+  "voix_off": "homme_age",
+  "badge": "Tous les médecins",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "laptop login screen desk morning light"
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B1.mp4",
+      "requete": "laptop email inbox hands desk",
+      "texte": "Médecins : la certification périodique *a sa plateforme*. | Chaque médecin y a *son compte*. | Il s’ouvre par un courriel… | sur l’adresse *liée à votre RPPS*.",
+      "voix": "[matter-of-fact] Médecins : la plateforme de la certification périodique, Ma Certif’ Pro Santé, vient d’ouvrir. | Chaque médecin y suit ses actions, dans un compte individuel. | Il s’ouvre par un courriel… | envoyé sur l’adresse électronique rattachée à votre R.P.P.S.",
+      "insert": {
+        "type": "messagerie",
+        "titre": "Votre messagerie",
+        "messages": [
+          {
+            "de": "Ma Certif’ Pro Santé",
+            "objet": "Ouverture de votre compte",
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B2.mp4",
+      "requete": "desk calendar pen planning daylight",
+      "texte": "La certification est *obligatoire* depuis le 1er janvier 2023. | Inscrit avant cette date ? | Votre 1re période s’achève *le 31 décembre 2031*. | Ensuite, des cycles *de 6 ans*.",
+      "voix": "La certification périodique est obligatoire depuis le premier janvier deux mille vingt-trois. | Inscrit à l’Ordre avant cette date ? | Votre première période s’achève le trente et un décembre deux mille trente et un. | Ensuite, des cycles de six ans.",
+      "insert": {
+        "type": "bascule",
+        "avant": {
+          "haut": "Janv. 2023",
+          "jour": "1",
+          "bas": "Obligatoire"
+        },
+        "apres": {
+          "haut": "Déc. 2031",
+          "jour": "31",
+          "bas": "Fin de la 1re période"
+        },
+        "legende_avant": "Depuis le",
+        "legende_apres": "Jusqu’au",
+        "pilule": "Inscrits avant 2023",
+        "temps": 1
+      }
+    },
+    {
+      "duree": 6.0,
+      "type": "chiffre",
+      "valeur": 8,
+      "suffixe": " actions",
+      "pictos": true,
+      "legende": "au moins : *2 dans chacun* des 4 blocs",
+      "fichier": "B3.mp4",
+      "requete": "stack of certificates papers desk daylight",
+      "voix": "Il vous faut au moins huit actions : deux dans chacun des quatre blocs."
+    },
+    {
+      "duree": 15.0,
+      "fichier": "B4.mp4",
+      "requete": "open notebook checklist pen hands daylight",
+      "texte": "Bloc 1 : *actualiser* les connaissances et les compétences. | Bloc 2 : renforcer la *qualité des pratiques* professionnelles. | Bloc 3 : améliorer *la relation* avec les patients. | Bloc 4 : mieux prendre en compte *sa santé personnelle*.",
+      "voix": "Bloc un : actualiser les connaissances et les compétences. | Bloc deux : renforcer la qualité des pratiques professionnelles. | Bloc trois : améliorer la relation avec les patients. | Bloc quatre : mieux prendre en compte sa santé personnelle, sans communiquer aucune donnée de santé.",
+      "insert": {
+        "type": "formulaire",
+        "titre": "Vos 4 blocs",
+        "lignes": [
+          {
+            "label": "Bloc 1",
+            "temps": 0
+          },
+          {
+            "label": "Bloc 2",
+            "temps": 1
+          },
+          {
+            "label": "Bloc 3",
+            "temps": 2
+          },
+          {
+            "label": "Bloc 4",
+            "temps": 3
+          }
+        ]
+      }
+    },
+    {
+      "duree": 15.0,
+      "fichier": "B5.mp4",
+      "requete": "folder documents certificates hands desk",
+      "texte": "Vos formations depuis 2023 peuvent compter… | DPC, formation continue, accréditation… | *si elles figurent* au référentiel. | Seront-elles versées *automatiquement* sur votre compte ? | L’Ordre *ne le dit pas*.",
+      "voix": "Vos actions depuis le premier janvier deux mille vingt-trois peuvent compter… | au titre du D.P.C., de la formation continue ou de l’accréditation… | si elles figurent dans le référentiel. | [curious] Seront-elles versées automatiquement sur votre compte ? | L’Ordre ne le dit pas : il recommande de conserver toutes vos attestations.",
+      "insert": {
+        "type": "dossier",
+        "titre": "Vos attestations depuis 2023",
+        "temps_question": 3
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B6.mp4",
+      "requete": "laptop email screen hands mouse bright",
+      "texte": "Attention aux *faux courriels*. | Selon l’Ordre, la plateforme écrit depuis *une seule adresse*. | Vérifiez l’expéditeur *avant de cliquer*.",
+      "voix": "[serious] Attention aux faux courriels. | Selon l’Ordre, la plateforme n’écrit que depuis une seule adresse, celle qui s’affiche ici. | Vérifiez l’expéditeur avant de cliquer sur un lien d’activation.",
+      "insert": {
+        "type": "messagerie",
+        "titre": "Votre messagerie",
+        "messages": [
+          {
+            "de": "macertifprosante@esante.gouv.fr",
+            "objet": "Activation de votre compte",
+            "temps": 1
+          },
+          {
+            "de": "Expéditeur inconnu",
+            "objet": "Activez votre compte",
+            "ton": "rouge",
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B7.mp4",
+      "requete": "letter envelope desk hands daylight",
+      "texte": "Et méfiez-vous des organismes… | qui présentent certaines actions *comme obligatoires*. | L’Ordre appelle *à la vigilance*.",
+      "voix": "Et méfiez-vous de certains organismes de formation… | qui présentent certaines actions comme obligatoires, ou imposent un parcours tout fait. | L’Ordre appelle à la vigilance.",
+      "insert": [
+        {
+          "type": "lettre",
+          "entete": "Organisme de formation",
+          "titre": "Parcours « obligatoire »"
+        },
+        {
+          "type": "tampon",
+          "texte": "Vigilance",
+          "sur": true,
+          "temps": 2
+        }
+      ]
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B8.mp4",
+      "requete": "office building entrance daylight",
+      "texte": "À la fin du cycle, l’Ordre a *6 mois* pour vérifier. | S’il manque des actions, vous êtes *invité à régulariser*. | À défaut, il peut saisir *la chambre disciplinaire*.",
+      "voix": "[serious] À la fin du cycle, le conseil départemental de l’Ordre a six mois pour vérifier vos actions. | S’il en manque, vous êtes entendu, et invité à régulariser. | À défaut, il peut saisir la chambre disciplinaire.",
+      "insert": {
+        "type": "frise",
+        "etapes": [
+          {
+            "label": "Fin du cycle",
+            "temps": 0
+          },
+          {
+            "label": "Vérification en 6 mois",
+            "temps": 0
+          },
+          {
+            "label": "Régularisation",
+            "temps": 1
+          },
+          {
+            "label": "Chambre disciplinaire",
+            "alerte": true,
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B9.mp4",
+      "requete": "notebook pen desk window light morning",
+      "texte": "Que faire *dès maintenant* ? | Nos *3 recommandations* sont sur le site.",
+      "voix": "[curious] Que faire dès maintenant ? | Nos trois recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 3
+      }
+    }
+  ]
+}

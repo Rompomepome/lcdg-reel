@@ -1,0 +1,231 @@
+{
+  "slug": "vaccination-5-euros-segur",
+  "date": "2026-12-05",
+  "rubrique": "pro",
+  "label": "Forfait médecin traitant",
+  "sous_titre": "Vacciné en pharmacie, votre patient vous rapporte *5 €*",
+  "appel": "Nos 4 recommandations :",
+  "voix_off": "femme_agee",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "nurse vaccine injection arm close up bright"
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B1.mp4",
+      "requete": "vaccine syringe vial hands gloves daylight",
+      "texte": "Médecins traitants : un patient vacciné contre la grippe… | peut vous rapporter *5 €*. | Même si c’est *le pharmacien* qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
+      "voix": "[warm] Médecins traitants : un patient vacciné contre la grippe, ou contre le Covid… | peut vous rapporter cinq euros. | Même si c’est le pharmacien qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
+      "insert": {
+        "type": "pharmacie",
+        "pilules": [
+          {
+            "texte": "Vacciné en pharmacie",
+            "temps": 0
+          },
+          {
+            "texte": "+5 € pour vous",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B2.mp4",
+      "requete": "senior woman bandage arm after vaccine smiling back view",
+      "texte": "Il faut un patient dont vous êtes *le médecin traitant*… | de 65 ans et plus, ou *à risque* de forme sévère dès 6 mois… | vacciné entre le 1er avril et *le 31 décembre*.",
+      "voix": "La condition : un patient dont vous êtes le médecin traitant… | âgé de soixante-cinq ans et plus, ou à risque de forme sévère dès six mois… | et vacciné entre le premier avril et le trente et un décembre.",
+      "insert": {
+        "type": "ages",
+        "titre": "Qui compte",
+        "ordre": [
+          0,
+          1
+        ],
+        "zones": [
+          {
+            "label": "Dès 6 mois",
+            "bulle": "Si à risque de forme sévère",
+            "ton": "bleu"
+          },
+          {
+            "label": "65 ans et plus",
+            "bulle": "Tous",
+            "ton": "vert"
+          }
+        ]
+      }
+    },
+    {
+      "duree": 14.0,
+      "fichier": "B3.mp4",
+      "requete": "doctor laptop dashboard hands desk daylight",
+      "texte": "Sur amelipro, *3 nouveaux* indicateurs… | grippe, Covid et pneumocoque. | Ils montrent qui est vacciné… et *à qui le proposer*. | Grippe et Covid : *5 €* par patient. | Pneumocoque : la rémunération est *« à venir »*.",
+      "voix": "Sur amelipro, trois nouveaux indicateurs… | la grippe, le Covid et le pneumocoque. | Ils montrent qui est identifié comme vacciné… et à qui la vaccination peut être proposée. | Grippe et Covid : cinq euros par patient. | [curious] Pneumocoque : la rémunération est encore « à venir ».",
+      "insert": {
+        "type": "ticket",
+        "titre": "Patientèle prévention",
+        "lignes": [
+          {
+            "label": "Grippe",
+            "valeur": "5 €",
+            "ok": true,
+            "temps": 3
+          },
+          {
+            "label": "Covid-19",
+            "valeur": "5 €",
+            "ok": true,
+            "temps": 3
+          },
+          {
+            "label": "Pneumocoque",
+            "valeur": "à venir",
+            "ok": false,
+            "temps": 4
+          }
+        ]
+      }
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B4.mp4",
+      "requete": "office workers corridor daylight back view",
+      "texte": "Mais seuls comptent *les vaccins facturés*. | Vacciné par la médecine du travail… | ou lors d’une campagne collective… | votre patient compte *comme non vacciné*.",
+      "voix": "[matter-of-fact] Mais l’indicateur ne compte que les vaccinations facturées à l’Assurance Maladie. | Un patient vacciné par la médecine du travail… | ou lors d’une campagne collective… | reste compté comme non vacciné. Et ne vous rapporte rien.",
+      "insert": {
+        "type": "circuit",
+        "lignes": [
+          {
+            "titre": "En pharmacie",
+            "etapes": [
+              "Facturé"
+            ],
+            "fin": "compté",
+            "ok": true,
+            "temps": 0
+          },
+          {
+            "titre": "Médecine du travail",
+            "etapes": [
+              "Non facturé"
+            ],
+            "fin": "non compté",
+            "ok": false,
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 4.0,
+      "type": "phrase",
+      "fichier": "B5.mp4",
+      "requete": "computer screen software office bright",
+      "texte": "Et votre logiciel ? *L’État peut payer*.",
+      "voix": "[warm] Et votre logiciel ? L’État peut payer sa mise à jour."
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B6.mp4",
+      "requete": "signing document pen hands desk daylight",
+      "texte": "La mise à jour *Ségur vague 2*… | est financée à 100 % par l’État… | si vous signez le bon de commande… | *dès la notification* de votre éditeur… | et si la commande part *avant mi-juillet 2027*.",
+      "voix": "La mise à jour Ségur vague deux… | est financée à cent pour cent par l’État… | si vous signez le bon de commande… | dès que votre éditeur vous envoie sa notification… | et si la commande est passée avant la mi-juillet deux mille vingt-sept.",
+      "insert": {
+        "type": "frise",
+        "etapes": [
+          {
+            "label": "Notification de l’éditeur",
+            "temps": 2
+          },
+          {
+            "label": "Bon de commande signé",
+            "temps": 3
+          },
+          {
+            "label": "Avant la mi-juillet 2027",
+            "alerte": true,
+            "temps": 4
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B7.mp4",
+      "requete": "health insurance card reader desk hands",
+      "texte": "Le DMP s’alimente *automatiquement*. | L’identité du patient est qualifiée *dès la carte Vitale*. | Et *une seule connexion* pour le logiciel et le DMP.",
+      "voix": "Avec la vague deux, vos prescriptions et vos comptes rendus partent au D.M.P. automatiquement. | L’identité nationale de santé est qualifiée dès l’insertion de la carte Vitale. | Et une seule authentification suffit pour le logiciel et le D.M.P.",
+      "insert": {
+        "type": "choix",
+        "lignes": [
+          {
+            "label": "DMP alimenté automatiquement",
+            "ok": true,
+            "temps": 0
+          },
+          {
+            "label": "INS qualifiée par la carte Vitale",
+            "ok": true,
+            "temps": 1
+          },
+          {
+            "label": "Une seule authentification",
+            "ok": true,
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 14.0,
+      "fichier": "B8.mp4",
+      "requete": "wall calendar office desk daylight",
+      "texte": "Et si votre éditeur *notifie trop tard* ? | L’Assurance Maladie, le 24 novembre, *ne l’a pas dit*. | La dotation numérique, jusqu’à 2 940 € par an… | exige la *dernière version* référencée Ségur.",
+      "voix": "[curious] Et si votre éditeur vous notifie trop tard pour commander à temps ? | Dans son annonce du vingt-quatre novembre, l’Assurance Maladie ne le dit pas. | L’enjeu dépasse la gratuité : la dotation numérique, jusqu’à deux mille neuf cent quarante euros par an… | exige un logiciel dans la dernière version référencée Ségur.",
+      "insert": {
+        "type": "sablier",
+        "pilules": [
+          {
+            "texte": "Notification de l’éditeur",
+            "temps": 0
+          },
+          {
+            "texte": "Trop tard ?",
+            "ton": "rouge",
+            "temps": 1
+          },
+          {
+            "texte": "Dotation : dernière version",
+            "temps": 3
+          }
+        ]
+      }
+    },
+    {
+      "duree": 8.0,
+      "fichier": "B9.mp4",
+      "requete": "hourglass desk window light",
+      "texte": "Selon nous, faire dépendre la gratuité de votre éditeur… | c’est laisser *votre calendrier* entre les mains d’un tiers.",
+      "voix": "[thoughtful] Selon nous, faire dépendre la gratuité d’une notification de l’éditeur… | c’est laisser votre calendrier entre les mains d’un tiers."
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B10.mp4",
+      "requete": "notebook pen desk window light morning",
+      "texte": "Que faire *d’ici le 31 décembre* ? | Nos *4 recommandations* sont sur le site.",
+      "voix": "[curious] Que faire d’ici le trente et un décembre ? | Nos quatre recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 4
+      }
+    }
+  ]
+}
