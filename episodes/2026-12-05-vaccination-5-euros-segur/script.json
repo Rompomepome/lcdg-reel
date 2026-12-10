@@ -20,7 +20,7 @@
     {
       "duree": 11.0,
       "fichier": "B1.mp4",
-      "requete": "vaccine syringe vial hands gloves daylight",
+      "requete": "vaccine vial syringe close up",
       "texte": "Médecins traitants : un patient vacciné contre la grippe… | peut vous rapporter *5 €*. | Même si c’est *le pharmacien* qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
       "voix": "[warm] Médecins traitants : un patient vacciné contre la grippe, ou contre le Covid… | peut vous rapporter cinq euros. | Même si c’est le pharmacien qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
       "insert": {
@@ -67,7 +67,7 @@
     {
       "duree": 14.0,
       "fichier": "B3.mp4",
-      "requete": "doctor laptop dashboard hands desk daylight",
+      "requete": "laptop screen chart hands office",
       "texte": "Sur amelipro, *3 nouveaux* indicateurs… | grippe, Covid et pneumocoque. | Ces indicateurs montrent… | qui est *identifié* comme vacciné… | et à qui proposer *le vaccin*. | Grippe et Covid : *5 €* par patient vacciné. | Pneumocoque : la rémunération est *« à venir »*.",
       "voix": "Sur amelipro, trois nouveaux indicateurs… | la grippe, le Covid et le pneumocoque. | Ces indicateurs montrent… | qui est identifié comme vacciné… | et à qui la vaccination peut être proposée. | Grippe et Covid : cinq euros par patient vacciné. | [curious] Pneumocoque : la rémunération est encore « à venir ».",
       "insert": {
@@ -160,7 +160,7 @@
     {
       "duree": 12.0,
       "fichier": "B7.mp4",
-      "requete": "health insurance card reader desk hands",
+      "requete": "medical software computer hands keyboard",
       "texte": "Avec la vague 2… | prescriptions et comptes rendus partent *seuls au DMP*. | L’identité du patient est qualifiée *dès la carte Vitale*. | Et *une seule connexion* pour le logiciel et le DMP.",
       "voix": "Avec la vague deux… | vos prescriptions et vos comptes rendus partent au D.M.P. automatiquement. | L’identité nationale de santé est qualifiée dès l’insertion de la carte Vitale. | Et une seule authentification suffit pour le logiciel et le D.M.P.",
       "insert": {
@@ -187,7 +187,7 @@
     {
       "duree": 14.0,
       "fichier": "B8.mp4",
-      "requete": "wall calendar office desk daylight",
+      "requete": "calendar page turning close up",
       "texte": "Et si votre éditeur *notifie trop tard* ? | Le 24 novembre, l’Assurance Maladie n’a rien dit *de ce cas*. | La dotation numérique, jusqu’à 2 940 € par an… | exige la *dernière version* référencée Ségur. | Quand la vague 2 sera-t-elle exigée ? *Rien n’est daté.*",
       "voix": "[curious] Et si votre éditeur vous notifie trop tard pour commander à temps ? | Dans son annonce du vingt-quatre novembre, l’Assurance Maladie ne le dit pas. | La dotation numérique, jusqu’à deux mille neuf cent quarante euros par an… | exige un logiciel dans la dernière version référencée Ségur. | Mais à partir de quand la vague deux sera-t-elle exigée ? Rien n’est encore daté.",
       "insert": {
@@ -213,7 +213,7 @@
     {
       "duree": 8.0,
       "fichier": "B9.mp4",
-      "requete": "hourglass desk window light",
+      "requete": "notebook calendar hands writing bright",
       "texte": "Selon nous, faire dépendre la gratuité… | d’une notification de l’éditeur… | c’est laisser *votre calendrier* entre les mains d’un tiers.",
       "voix": "[thoughtful] Selon nous, faire dépendre la gratuité… | d’une notification de l’éditeur… | c’est laisser votre calendrier entre les mains d’un tiers."
     },
