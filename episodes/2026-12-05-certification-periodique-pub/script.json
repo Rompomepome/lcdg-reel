@@ -1,0 +1,85 @@
+{
+  "slug": "certification-periodique-pub",
+  "date": "2026-12-05",
+  "rubrique": "pro",
+  "label": "Certification périodique",
+  "sous_titre": "Inscrit avant 2023 ? Au moins *8 actions* d’ici fin 2031",
+  "appel": "Nos 3 recommandations :",
+  "voix_off": "homme_age",
+  "badge": "Médecins généralistes",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "voix_tempo": 1.12,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "laptop login screen desk morning light"
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B1.mp4",
+      "requete": "laptop email inbox hands desk",
+      "texte": "Médecins : la certification périodique *a sa plateforme*. | Chaque médecin aura *son compte* sur la plateforme. | Vous serez prévenu par un courriel… | sur l’adresse *liée à votre RPPS*.",
+      "voix": "[matter-of-fact] Médecins : la plateforme de la certification périodique, Ma Certif’ Pro Santé, vient d’ouvrir. | Chaque médecin y suivra ses actions, dans un compte individuel. | Vous serez prévenu de son ouverture par un courriel… | envoyé sur l’adresse électronique rattachée à votre R.P.P.S.",
+      "insert": {
+        "type": "messagerie",
+        "titre": "Votre messagerie",
+        "messages": [
+          {
+            "de": "Ma Certif’ Pro Santé",
+            "objet": "Ouverture de votre compte",
+            "temps": 0
+          }
+        ]
+      }
+    },
+    {
+      "duree": 6.0,
+      "type": "chiffre",
+      "valeur": 8,
+      "suffixe": " actions",
+      "pictos": true,
+      "legende": "au moins : *2 dans chacun* des 4 blocs",
+      "fichier": "B2.mp4",
+      "requete": "stack of certificates papers desk daylight",
+      "voix": "Il vous faut au moins huit actions : deux dans chacun des quatre blocs."
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B3.mp4",
+      "requete": "email inbox laptop screen close up",
+      "texte": "Attention aux *faux courriels*. | Selon l’Ordre, la plateforme écrit depuis *une seule adresse*. | L’Ordre demande de vérifier l’expéditeur *avant de cliquer*.",
+      "voix": "[serious] Attention aux faux courriels. | Selon l’Ordre, la plateforme n’écrit que depuis une seule adresse, celle qui s’affiche ici. | L’Ordre demande de vérifier l’expéditeur avant de cliquer sur un lien d’activation.",
+      "insert": {
+        "type": "messagerie",
+        "titre": "Votre messagerie",
+        "messages": [
+          {
+            "de": "macertifprosante@esante.gouv.fr",
+            "objet": "Activation de votre compte",
+            "temps": 1
+          },
+          {
+            "de": "Expéditeur inconnu",
+            "objet": "Activez votre compte",
+            "ton": "rouge",
+            "temps": 2
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B4.mp4",
+      "requete": "coffee laptop desk morning bright",
+      "texte": "Que faire *dès maintenant* ? | Nos *3 recommandations* sont sur le site.",
+      "voix": "[curious] Que faire dès maintenant ? | Nos trois recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 3
+      }
+    }
+  ]
+}

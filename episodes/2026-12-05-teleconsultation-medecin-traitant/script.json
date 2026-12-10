@@ -14,12 +14,12 @@
       "duree": 3.0,
       "texte": null,
       "fichier": "B0.mp4",
-      "requete": "laptop video call home desk bright plant"
+      "requete": "home office laptop plant bright"
     },
     {
       "duree": 12.0,
       "fichier": "B1.mp4",
-      "requete": "hands laptop video consultation desk bright",
+      "requete": "hands typing laptop desk stethoscope",
       "texte": "Médecins traitants : vos patients en téléconsultation… | *sans plafond*. | Un médecin ne peut pas faire plus de *20 %* à distance… | sauf avec *sa patientèle* médecin traitant.",
       "voix": "Médecins traitants : quand vous téléconsultez vos propres patients… | il n’y a pas de plafond. | Un médecin ne peut pas faire plus de vingt pour cent de son activité à distance, sur l’année… | sauf le médecin traitant, avec sa patientèle médecin traitant.",
       "insert": {
@@ -29,7 +29,7 @@
         "centre": "au plus",
         "legende_part": "à distance",
         "legende_reste": "au cabinet",
-        "temps_part": 2
+        "temps_part": 1
       }
     },
     {
@@ -70,7 +70,7 @@
     {
       "duree": 15.0,
       "fichier": "B4.mp4",
-      "requete": "webcam laptop desk home office daylight",
+      "requete": "laptop camera desk close up",
       "texte": "Et votre équipement vidéo ? | Le forfait structure, qui aidait à s’équiper, a été *remplacé*… | par la dotation numérique, le 1er janvier 2026. | La dotation n’a *aucun indicateur* de téléconsultation. | Une autre aide prend-elle le relais ? *Rien n’est dit.*",
       "voix": "[curious] Et votre équipement de vidéotransmission ? | Le forfait structure, qui aidait à s’équiper, a été remplacé… | par la dotation numérique, le premier janvier deux mille vingt-six. | La dotation n’a aucun indicateur de téléconsultation. | Une autre aide prend-elle le relais ? L’Assurance Maladie ne le dit pas.",
       "insert": {
@@ -110,7 +110,7 @@
     {
       "duree": 14.0,
       "fichier": "B6.mp4",
-      "requete": "doctor desk patient file folder hands daylight",
+      "requete": "doctor desk window plant daylight",
       "texte": "Selon nous, la téléconsultation du médecin traitant… | est *la mieux placée*. | Vous connaissez le patient, et pouvez *le revoir au cabinet*. | Et 25 € au lieu de 30 €… | selon nous, *n’encourage pas* à l’utiliser.",
       "voix": "[warm] Selon nous, la téléconsultation du médecin traitant… | est la mieux placée qui soit. | Vous connaissez le patient et son dossier, et vous pouvez le revoir au cabinet si besoin. | Mais la payer vingt-cinq euros, quand la consultation en vaut trente… | selon nous, n’encourage pas à l’utiliser.",
       "insert": {
@@ -132,7 +132,7 @@
     {
       "duree": 7.0,
       "fichier": "B7.mp4",
-      "requete": "notebook pen desk window light morning",
+      "requete": "smartphone browsing website hands bright",
       "texte": "Que faire *dès maintenant* ? | Nos *2 recommandations* sont sur le site.",
       "voix": "[curious] Que faire dès maintenant ? | Nos deux recommandations sont sur le site du Cercle.",
       "insert": {

@@ -1,0 +1,109 @@
+{
+  "slug": "vaccination-5-euros-segur-pub",
+  "date": "2026-12-05",
+  "rubrique": "pro",
+  "label": "Forfait médecin traitant",
+  "sous_titre": "Vacciné en pharmacie, votre patient peut vous rapporter *5 €*",
+  "appel": "Nos 4 recommandations :",
+  "voix_off": "femme_agee",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "voix_tempo": 1.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "nurse vaccine injection arm close up bright"
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B1.mp4",
+      "requete": "vaccine vial syringe close up",
+      "texte": "Médecins traitants : un patient vacciné contre la grippe… | peut vous rapporter *5 €*. | Même si c’est *le pharmacien* qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
+      "voix": "[warm] Médecins traitants : un patient vacciné contre la grippe, ou contre le Covid… | peut vous rapporter cinq euros. | Même si c’est le pharmacien qui l’a vacciné… | ou l’infirmier, ou la sage-femme.",
+      "insert": {
+        "type": "pharmacie",
+        "pilules": [
+          {
+            "texte": "Vacciné en pharmacie",
+            "temps": 0
+          },
+          {
+            "texte": "+5 € possibles",
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B2.mp4",
+      "requete": "senior woman bandage arm after vaccine smiling back view",
+      "texte": "Il faut un patient dont vous êtes *le médecin traitant*… | de 65 ans et plus, ou *à risque* de forme sévère dès 6 mois… | vacciné entre le 1er avril et *le 31 décembre*.",
+      "voix": "La condition : un patient dont vous êtes le médecin traitant… | âgé de soixante-cinq ans et plus, ou à risque de forme sévère dès six mois… | et vacciné entre le premier avril et le trente et un décembre.",
+      "insert": {
+        "type": "ages",
+        "titre": "Qui compte",
+        "ordre": [
+          0,
+          1
+        ],
+        "zones": [
+          {
+            "label": "Dès 6 mois",
+            "bulle": "Si à risque de forme sévère",
+            "ton": "bleu"
+          },
+          {
+            "label": "65 ans et plus",
+            "bulle": "Tous",
+            "ton": "vert"
+          }
+        ]
+      }
+    },
+    {
+      "duree": 13.0,
+      "fichier": "B3.mp4",
+      "requete": "office workers corridor daylight back view",
+      "texte": "Mais l’indicateur ne compte que *les vaccins facturés*. | Vacciné par la médecine du travail… | ou lors d’une campagne collective… | votre patient compte *comme non vacciné*.",
+      "voix": "[matter-of-fact] Mais l’indicateur ne compte que les vaccinations facturées à l’Assurance Maladie. | Un patient vacciné par la médecine du travail… | ou lors d’une campagne collective… | reste compté comme non vacciné. Et ne vous rapporte rien.",
+      "insert": {
+        "type": "circuit",
+        "lignes": [
+          {
+            "titre": "En pharmacie",
+            "etapes": [
+              "Facturé"
+            ],
+            "fin": "compté",
+            "ok": true,
+            "temps": 0
+          },
+          {
+            "titre": "Médecine du travail",
+            "etapes": [
+              "Non facturé"
+            ],
+            "fin": "non compté",
+            "ok": false,
+            "temps": 1
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B4.mp4",
+      "requete": "notebook pen desk window light morning",
+      "texte": "Que faire *dès maintenant* ? | Nos *4 recommandations* sont sur le site.",
+      "voix": "[curious] Que faire dès maintenant ? | Nos quatre recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 4
+      }
+    }
+  ]
+}

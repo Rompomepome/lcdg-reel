@@ -1,0 +1,69 @@
+{
+  "slug": "teleconsultation-medecin-traitant-pub",
+  "date": "2026-12-05",
+  "rubrique": "numerique",
+  "label": "Téléconsultation",
+  "sous_titre": "Médecin traitant ? Avec vos patients, téléconsultez *sans plafond*",
+  "appel": "Nos 2 recommandations :",
+  "voix_off": "femme_jeune",
+  "badge": "Médecins traitants",
+  "bandeau": "L’analyse complète | sur *notre site*",
+  "son_limite_db": -4.0,
+  "blocs": [
+    {
+      "duree": 3.0,
+      "texte": null,
+      "fichier": "B0.mp4",
+      "requete": "home office laptop plant bright"
+    },
+    {
+      "duree": 12.0,
+      "fichier": "B1.mp4",
+      "requete": "hands typing laptop desk stethoscope",
+      "texte": "Médecins traitants : vos patients en téléconsultation… | *sans plafond*. | Un médecin ne peut pas faire plus de *20 %* à distance… | sauf avec *sa patientèle* médecin traitant.",
+      "voix": "Médecins traitants : quand vous téléconsultez vos propres patients… | il n’y a pas de plafond. | Un médecin ne peut pas faire plus de vingt pour cent de son activité à distance, sur l’année… | sauf le médecin traitant, avec sa patientèle médecin traitant.",
+      "insert": {
+        "type": "part",
+        "pastille": "Hors patientèle médecin traitant",
+        "part": 20,
+        "centre": "au plus",
+        "legende_part": "à distance",
+        "legende_reste": "au cabinet",
+        "temps_part": 1
+      }
+    },
+    {
+      "duree": 11.0,
+      "fichier": "B2.mp4",
+      "requete": "coins euro table hands daylight",
+      "texte": "Mais la téléconsultation du généraliste… | est payée *25 €* en métropole… | soit *5 € de moins* qu’une consultation au cabinet.",
+      "voix": "[matter-of-fact] Mais la téléconsultation du généraliste… | est payée vingt-cinq euros, en métropole… | soit cinq euros de moins qu’une consultation au cabinet, à trente euros.",
+      "insert": {
+        "type": "barres",
+        "suffixe": " €",
+        "lignes": [
+          {
+            "label": "Consultation (G)",
+            "valeur": 30,
+            "reference": true
+          },
+          {
+            "label": "Téléconsultation (TCG)",
+            "valeur": 25
+          }
+        ]
+      }
+    },
+    {
+      "duree": 7.0,
+      "fichier": "B3.mp4",
+      "requete": "smartphone browsing website hands bright",
+      "texte": "Que faire *dès maintenant* ? | Nos *2 recommandations* sont sur le site.",
+      "voix": "[curious] Que faire dès maintenant ? | Nos deux recommandations sont sur le site du Cercle.",
+      "insert": {
+        "type": "verrou",
+        "n": 2
+      }
+    }
+  ]
+}

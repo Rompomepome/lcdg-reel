@@ -67,7 +67,7 @@
     {
       "duree": 14.0,
       "fichier": "B3.mp4",
-      "requete": "laptop screen chart hands office",
+      "requete": "checklist tablet hands daylight",
       "texte": "Sur amelipro, *3 nouveaux* indicateurs… | grippe, Covid et pneumocoque. | Ces indicateurs montrent… | qui est *identifié* comme vacciné… | et à qui proposer *le vaccin*. | Grippe et Covid : *5 €* par patient vacciné. | Pneumocoque : la rémunération est *« à venir »*.",
       "voix": "Sur amelipro, trois nouveaux indicateurs… | la grippe, le Covid et le pneumocoque. | Ces indicateurs montrent… | qui est identifié comme vacciné… | et à qui la vaccination peut être proposée. | Grippe et Covid : cinq euros par patient vacciné. | [curious] Pneumocoque : la rémunération est encore « à venir ».",
       "insert": {
@@ -142,11 +142,19 @@
         "type": "frise",
         "etapes": [
           {
-            "label": "Notification de l’éditeur",
-            "temps": 3
+            "label": "Mise à jour Ségur vague 2",
+            "temps": 0
+          },
+          {
+            "label": "Financée à 100 % par l’État",
+            "temps": 1
           },
           {
             "label": "Bon de commande signé",
+            "temps": 2
+          },
+          {
+            "label": "Dès la notification de l’éditeur",
             "temps": 3
           },
           {
